@@ -1,0 +1,271 @@
+{
+  "course": {
+    "name": "¿Quieres terminar tu contrato? Devolución de tu auto Wift",
+    "description": "<p>Todo lo que necesitas saber para terminar tu contrato y devolver tu auto sin sorpresas: requisitos para terminar antes, el paso a paso de la devolución, cómo preparar el auto, qué pasa si algo no está bien y cómo quedan tus cuentas.</p>",
+    "tags": ["Clientes", "Término de contrato"],
+    "enroll": "public",
+    "visibility": "public",
+    "attach_pdf": "guia_termino_contrato_wift.pdf",
+    "pdf_lesson_name": "Guía completa en PDF (descargable)"
+  },
+  "sections": [
+    {
+      "name": "1. ¿Puedo terminar antes?",
+      "lessons": [
+        {
+          "name": "Los 4 requisitos para terminar antes",
+          "minutes": 4,
+          "html": "<p>Para terminar tu contrato antes de la fecha de término, tienes que cumplir estas <strong>4 cosas</strong>:</p><ol><li><strong>Ya pasaron 6 meses.</strong> Puedes pedirlo cuando ya pasaron al menos 6 meses desde que empezó tu contrato.</li><li><strong>Estás al día.</strong> No puedes tener cuotas atrasadas al momento de pedirlo.</li><li><strong>Nos avisas con 30 días.</strong> Escríbenos a <a href=\"mailto:servicios@wift.cl\">servicios@wift.cl</a> al menos 30 días antes del día en que quieres devolver el auto.</li><li><strong>Pagas el cargo por término.</strong> Es el 30% de las cuotas que te faltaban para terminar el contrato. Se calcula con la Cuota Base de tu contrato.</li></ol><h4>Ejemplo del cargo por término</h4><p>10 cuotas × $500.000 = $5.000.000 → 30% = <strong>$1.500.000</strong></p><p><em>Si tu contrato termina en su fecha normal, este cargo no aplica.</em></p>"
+        },
+        {
+          "name": "Antes de decidir: renovar o comprar",
+          "minutes": 2,
+          "html": "<p>Antes de terminar tu contrato, conoce tus otras opciones:</p><ul><li><strong>Renovar tu contrato</strong>, con el mismo auto o con uno completamente nuevo. Nuestra área de Renovaciones te contactará. Si renuevas antes de tiempo, podemos revisar o flexibilizar el cargo por término.</li><li><strong>Ejercer tu opción de compra.</strong> Si tu contrato actual tiene opción de compra, puedes quedarte con el auto.</li></ul><p>Si te interesa alguna, escríbenos a <a href=\"mailto:servicios@wift.cl\">servicios@wift.cl</a> y te enviaremos nuestra guía para clientes con el proceso.</p>"
+        }
+      ],
+      "quiz": {
+        "name": "Cuestionario: ¿Puedo terminar antes?",
+        "questions": [
+          {
+            "question": "¿Cuánto tiempo debe haber pasado desde que empezó tu contrato para pedir el término anticipado?",
+            "answers": [
+              {"text": "Al menos 3 meses", "correct": false},
+              {"text": "Al menos 6 meses", "correct": true, "comment": "Correcto: el mínimo son 6 meses desde el inicio del contrato."},
+              {"text": "Al menos 12 meses", "correct": false},
+              {"text": "No hay mínimo", "correct": false}
+            ]
+          },
+          {
+            "question": "¿Con cuánta anticipación debes avisar a Wift que quieres devolver el auto?",
+            "answers": [
+              {"text": "15 días", "correct": false},
+              {"text": "30 días", "correct": true, "comment": "Correcto: escribe a servicios@wift.cl al menos 30 días antes."},
+              {"text": "60 días", "correct": false},
+              {"text": "El mismo día", "correct": false}
+            ]
+          },
+          {
+            "question": "Te faltan 10 cuotas de $500.000 para terminar tu contrato. ¿Cuánto es el cargo por término anticipado?",
+            "answers": [
+              {"text": "$500.000", "correct": false},
+              {"text": "$1.500.000", "correct": true, "comment": "Correcto: 10 × $500.000 = $5.000.000, y el 30% es $1.500.000."},
+              {"text": "$3.000.000", "correct": false},
+              {"text": "$5.000.000", "correct": false}
+            ]
+          },
+          {
+            "question": "Si tu contrato termina en su fecha normal, ¿pagas el cargo por término?",
+            "answers": [
+              {"text": "Sí, siempre se paga", "correct": false},
+              {"text": "No, solo aplica si terminas antes", "correct": true, "comment": "Correcto: el cargo solo aplica al término anticipado."},
+              {"text": "Solo la mitad", "correct": false}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "2. Paso a paso de la devolución",
+      "lessons": [
+        {
+          "name": "Los 5 pasos para devolver tu auto",
+          "minutes": 5,
+          "html": "<p>Así funciona la devolución de tu auto, ya sea que termines antes o en la fecha de tu contrato.</p><ol><li><strong>Nos ponemos en contacto</strong> <em>(juntos)</em>.<br>Si quieres terminar antes: nos escribes con 30 días de anticipación. Si tu contrato está por terminar: te contactamos 3 meses antes para ver si quieres renovar, terminar o ejercer tu opción de compra.</li><li><strong>Agendamos la devolución</strong> <em>(juntos)</em>.<br>Te proponemos día y hora para ir a nuestras oficinas. Tú nos confirmas que vas a asistir y nos mandas una foto del odómetro con los kilómetros actuales del auto.</li><li><strong>Te enviamos el cálculo aproximado</strong> <em>(Wift)</em>.<br>Antes del día de devolución te mandamos un cálculo aproximado de lo que tendrías que pagar al terminar tu contrato.</li><li><strong>Devuelves el auto en nuestras oficinas</strong> <em>(juntos)</em>.<br>Revisamos el auto contigo y firmamos el acta de devolución inicial. Ese día actualizamos el cálculo con lo que realmente tienes que pagar, sumando los recobros que haya a esa fecha, y dejamos tus cuentas al día.</li><li><strong>Revisión final en nuestro centro de acopio</strong> <em>(Wift)</em>.<br>Después revisamos el auto con más detalle y hacemos el acta de devolución final. Esto puede tomar entre 1 y 3 meses.</li></ol>"
+        }
+      ],
+      "quiz": {
+        "name": "Cuestionario: Paso a paso",
+        "questions": [
+          {
+            "question": "Si tu contrato está por terminar en su fecha normal, ¿cuándo te contacta Wift?",
+            "answers": [
+              {"text": "1 semana antes", "correct": false},
+              {"text": "1 mes antes", "correct": false},
+              {"text": "3 meses antes", "correct": true, "comment": "Correcto: te contactamos 3 meses antes para ver si renuevas, terminas o compras."},
+              {"text": "No te contactan", "correct": false}
+            ]
+          },
+          {
+            "question": "Al confirmar el día de devolución, ¿qué debes enviar a Wift?",
+            "answers": [
+              {"text": "Una foto del odómetro con los kilómetros actuales", "correct": true, "comment": "Correcto: así podemos preparar el cálculo aproximado."},
+              {"text": "Una copia de tu licencia de conducir", "correct": false},
+              {"text": "El comprobante de la última cuota", "correct": false}
+            ]
+          },
+          {
+            "question": "¿Qué documento se firma el día que devuelves el auto en las oficinas?",
+            "answers": [
+              {"text": "El acta de entrega", "correct": false},
+              {"text": "El acta de devolución inicial", "correct": true, "comment": "Correcto: el acta final se hace después, en el centro de acopio."},
+              {"text": "El acta de devolución final", "correct": false}
+            ]
+          },
+          {
+            "question": "¿Cuánto puede tardar la revisión final en el centro de acopio?",
+            "answers": [
+              {"text": "Ese mismo día", "correct": false},
+              {"text": "Entre 1 y 3 meses", "correct": true, "comment": "Correcto."},
+              {"text": "Hasta 12 meses", "correct": false}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "3. Preparación y revisión del auto",
+      "lessons": [
+        {
+          "name": "Cómo debe estar el auto el día de la devolución",
+          "minutes": 3,
+          "html": "<p>El día de la devolución, el auto tiene que estar así:</p><ul><li><strong>Limpio</strong>, por dentro y por fuera.</li><li><strong>Con al menos 1/4 de estanque.</strong> La aguja del combustible tiene que marcar 1/4 o más.</li><li><strong>Con todo lo que venía en el auto.</strong> Todos los accesorios que recibiste al inicio del contrato:<ul><li>Rueda de repuesto</li><li>Gata</li><li>Kit de seguridad</li><li>Documentos del auto</li><li>Pisos de goma</li></ul></li></ul><p><strong>¿No recuerdas qué venía con el auto?</strong> Solicita y revisa tu <em>acta de entrega</em>. Ahí aparece todo lo que recibiste al inicio.</p>"
+        },
+        {
+          "name": "Lo que revisamos",
+          "minutes": 2,
+          "html": "<p>Además de la lista de preparación, en las dos actas de devolución (inicial y final) revisamos:</p><ul><li><strong>Carrocería, interior y neumáticos.</strong> Miramos el auto por fuera, por dentro y sus neumáticos para ver si tiene daños.</li><li><strong>Kilometraje.</strong> Vemos que no pasaste el límite de kilómetros de tu contrato.</li><li><strong>Estado mecánico.</strong> Revisamos el motor, los frenos y otros sistemas importantes.</li></ul>"
+        }
+      ],
+      "quiz": {
+        "name": "Cuestionario: Preparación del auto",
+        "questions": [
+          {
+            "question": "¿Con cuánto combustible, como mínimo, debes devolver el auto?",
+            "answers": [
+              {"text": "Estanque lleno", "correct": false},
+              {"text": "1/2 estanque", "correct": false},
+              {"text": "1/4 de estanque", "correct": true, "comment": "Correcto: la aguja debe marcar 1/4 o más."},
+              {"text": "No importa el nivel", "correct": false}
+            ]
+          },
+          {
+            "question": "¿Cuál de estos elementos NO está en la lista de accesorios que debes devolver?",
+            "answers": [
+              {"text": "Rueda de repuesto", "correct": false},
+              {"text": "Kit de seguridad", "correct": false},
+              {"text": "Silla para niños", "correct": true, "comment": "Correcto: la lista es rueda de repuesto, gata, kit de seguridad, documentos del auto y pisos de goma."},
+              {"text": "Pisos de goma", "correct": false}
+            ]
+          },
+          {
+            "question": "¿Dónde puedes ver todo lo que recibiste con el auto al inicio del contrato?",
+            "answers": [
+              {"text": "En el acta de entrega", "correct": true, "comment": "Correcto: solicítala y revísala antes de la devolución."},
+              {"text": "En la última factura", "correct": false},
+              {"text": "En el padrón del auto", "correct": false}
+            ]
+          },
+          {
+            "question": "¿Qué se revisa en las actas de devolución, además de la lista de preparación?",
+            "answers": [
+              {"text": "Carrocería, interior y neumáticos; kilometraje; y estado mecánico", "correct": true, "comment": "Correcto."},
+              {"text": "Solo la carrocería", "correct": false},
+              {"text": "Solo el kilometraje", "correct": false}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "4. Si algo no está bien",
+      "lessons": [
+        {
+          "name": "Daños no registrados y kilómetros extra",
+          "minutes": 4,
+          "html": "<p>Así funcionan los cobros si encontramos algo en la revisión.</p><h4>Si encontramos un daño que no teníamos registrado</h4><p>Puede pasar que en la revisión aparezca un daño mayor que no se nos informó en su momento. En ese caso, evaluamos si se puede pasar por el seguro:</p><ul><li><strong>Si se puede pasar por el seguro:</strong> pagas el deducible de <strong>10 UF + IVA por cada evento</strong>.</li><li><strong>Si ya no se puede declarar</strong>, porque pasó el plazo para avisarlo: pagas el <strong>costo completo de la reparación</strong>.</li></ul><p>Por eso, <strong>avísanos de cualquier choque o siniestro dentro de las 24 horas</strong>. Así podemos declararlo a tiempo.</p><h4>Kilómetros extra</h4><p>Si pasaste el límite de kilómetros de tu contrato, se cobra cada kilómetro extra a <strong>0,006 UF + IVA por km</strong>.</p><p><em>Ejemplo: 1.000 km extra = 6 UF + IVA.</em></p>"
+        }
+      ],
+      "quiz": {
+        "name": "Cuestionario: Si algo no está bien",
+        "questions": [
+          {
+            "question": "En la revisión aparece un daño no informado y se puede pasar por el seguro. ¿Cuánto pagas?",
+            "answers": [
+              {"text": "Nada", "correct": false},
+              {"text": "El deducible de 10 UF + IVA por cada evento", "correct": true, "comment": "Correcto."},
+              {"text": "El costo completo de la reparación", "correct": false},
+              {"text": "5 UF por todos los daños", "correct": false}
+            ]
+          },
+          {
+            "question": "¿Qué pasa si el daño ya no se puede declarar al seguro porque pasó el plazo?",
+            "answers": [
+              {"text": "Pagas el deducible igual", "correct": false},
+              {"text": "Pagas el costo completo de la reparación", "correct": true, "comment": "Correcto: por eso es clave avisar a tiempo."},
+              {"text": "Wift asume el costo", "correct": false}
+            ]
+          },
+          {
+            "question": "¿Dentro de cuánto tiempo debes avisar a Wift de un choque o siniestro?",
+            "answers": [
+              {"text": "24 horas", "correct": true, "comment": "Correcto: así se puede declarar a tiempo."},
+              {"text": "7 días", "correct": false},
+              {"text": "30 días", "correct": false},
+              {"text": "Al devolver el auto", "correct": false}
+            ]
+          },
+          {
+            "question": "Te pasaste 1.000 km del límite de tu contrato. ¿Cuánto se cobra?",
+            "answers": [
+              {"text": "0,6 UF + IVA", "correct": false},
+              {"text": "6 UF + IVA", "correct": true, "comment": "Correcto: 1.000 km × 0,006 UF = 6 UF + IVA."},
+              {"text": "60 UF + IVA", "correct": false}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "5. Las cuentas, claras",
+      "lessons": [
+        {
+          "name": "Qué pasa con tus pagos el día de la devolución",
+          "minutes": 3,
+          "html": "<h4>Te devolvemos los días que no usaste</h4><p>Wift cobra el mes completo al inicio de cada mes. Si devuelves el auto antes de que termine el mes, te devolvemos lo que pagaste por los días que quedan.</p><p><em>Ejemplo: si usaste el auto los días 1 al 15, te devolvemos los días 16 al 30.</em></p><h4>Pagas tus facturas pendientes</h4><p>Todas las que estén sin pagar, incluido el cargo por término anticipado si corresponde.</p><h4>Damos de baja tu cuenta Copec</h4><p>Ese mismo día, para que no se hagan más cargas de combustible.</p><h4>Cobramos los TAG y el combustible del último tramo</h4><p>Los que usaste desde tu última factura hasta el día de la devolución.</p>"
+        },
+        {
+          "name": "Lo que puede llegar después de terminar",
+          "minutes": 2,
+          "html": "<ul><li><strong>Entre 1 y 3 meses: daños de la revisión final.</strong> Si el acta de devolución final muestra un daño que no habíamos visto, te lo informamos y se cobra como explica la sección 4.</li><li><strong>Hasta 12 meses: TAG y multas de tránsito.</strong> Los TAG y multas de cuando tenías el auto pueden llegar después. Se cobran con un <strong>5% adicional</strong> por la gestión del pago.</li></ul><p>Siempre te enviaremos el detalle de cada cobro.</p><p><strong>¿Tienes dudas?</strong> Escríbenos a <a href=\"mailto:servicios@wift.cl\">servicios@wift.cl</a>.</p>"
+        }
+      ],
+      "quiz": {
+        "name": "Cuestionario: Las cuentas",
+        "questions": [
+          {
+            "question": "Devuelves el auto el día 15 de un mes de 30 días. ¿Qué pasa con lo que pagaste ese mes?",
+            "answers": [
+              {"text": "Nada, el mes ya estaba pagado", "correct": false},
+              {"text": "Wift te devuelve lo pagado por los días 16 al 30", "correct": true, "comment": "Correcto: se devuelven los días que no usaste."},
+              {"text": "Debes pagar el mes siguiente completo", "correct": false}
+            ]
+          },
+          {
+            "question": "¿Cuándo se da de baja tu cuenta Copec?",
+            "answers": [
+              {"text": "El mismo día de la devolución", "correct": true, "comment": "Correcto: así no se hacen más cargas de combustible."},
+              {"text": "Un mes después", "correct": false},
+              {"text": "Cuando termina la revisión final", "correct": false}
+            ]
+          },
+          {
+            "question": "¿Hasta cuánto tiempo después pueden llegar cobros de TAG y multas de tránsito?",
+            "answers": [
+              {"text": "Hasta 1 mes", "correct": false},
+              {"text": "Hasta 3 meses", "correct": false},
+              {"text": "Hasta 12 meses", "correct": true, "comment": "Correcto."}
+            ]
+          },
+          {
+            "question": "¿Cómo se cobran los TAG y multas que llegan después de terminar el contrato?",
+            "answers": [
+              {"text": "Con un 5% adicional por la gestión del pago", "correct": true, "comment": "Correcto."},
+              {"text": "Con un 30% adicional", "correct": false},
+              {"text": "Sin ningún recargo", "correct": false}
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
