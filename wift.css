@@ -1,0 +1,28 @@
+/* Estilos de contenido Wift: sirven en la demo y en Odoo eLearning */
+.wift-lead{font-size:1.15em;color:#3b4a55;margin:0 0 1.2em}
+.wift-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:1em 0}
+.wift-card{background:#eef3f7;border-radius:14px;padding:18px 20px}
+.wift-card h4{margin:0 0 6px;font-size:1.02em;color:#1f2d36}
+.wift-card p{margin:0;color:#3b4a55}
+.wift-example{border:1.5px solid #c9d6df;border-radius:14px;padding:18px 20px;margin:1.2em 0;background:#fff}
+.wift-label{display:inline-block;font-size:.72em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#507182;margin-bottom:6px}
+.wift-calc{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:1.05em}
+.wift-calc span{background:#eef3f7;border-radius:8px;padding:4px 10px}
+.wift-calc b{background:#507182;color:#fff;border-radius:8px;padding:4px 12px}
+.wift-note{background:#f5f7f9;border-left:4px solid #507182;border-radius:0 10px 10px 0;padding:12px 16px;margin:1.2em 0}
+.wift-alert{background:#fff7e8;border-left-color:#d99a20}
+.wift-steps{list-style:none;counter-reset:s;padding:0;margin:1em 0}
+.wift-steps li{counter-increment:s;position:relative;padding:0 0 22px 58px}
+.wift-steps li:before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:#507182;color:#fff;display:grid;place-items:center;font-weight:700}
+.wift-steps li:not(:last-child):after{content:"";position:absolute;left:18px;top:42px;bottom:4px;width:2px;background:#d5e0e7}
+.wift-steps h4{margin:6px 0 4px}.wift-steps p{margin:0 0 6px;color:#3b4a55}
+.wift-tag{font-size:.65em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#eef3f7;color:#507182;border-radius:20px;padding:3px 9px;vertical-align:middle;margin-left:6px}
+.wift-check{list-style:none;padding:0;margin:1em 0}
+.wift-check li{position:relative;padding:12px 14px 12px 50px;border-bottom:1px solid #e6ecf0}
+.wift-check li:before{content:"✓";position:absolute;left:12px;top:12px;width:26px;height:26px;border-radius:50%;background:#e3f1ea;color:#1d7a55;display:grid;place-items:center;font-weight:700}
+.wift-chips{display:flex;flex-wrap:wrap;gap:8px}
+.wift-chips span{border:1px solid #c9d6df;border-radius:30px;padding:6px 14px;font-size:.92em;background:#fff}
+.wift-split{display:grid;grid-template-columns:1fr 1fr;border-radius:10px;overflow:hidden;font-size:.9em;margin-top:10px}
+.wift-split span{padding:10px;text-align:center;background:#dfe7ed}.wift-split span+span{background:#507182;color:#fff}
+.wift-grid-3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:700px){.wift-grid,.wift-grid-3{grid-template-columns:1fr}}

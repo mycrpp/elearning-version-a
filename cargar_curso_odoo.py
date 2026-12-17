@@ -65,6 +65,10 @@ def main():
         channel_vals["visibility"] = c["visibility"]
     if "description_short" in channel_fields:
         channel_vals["description_short"] = c.get("description", "")
+    cover = c.get("cover_image")
+    if cover and os.path.exists(os.path.join(base_dir, cover)) and "image_1920" in channel_fields:
+        with open(os.path.join(base_dir, cover), "rb") as f:
+            channel_vals["image_1920"] = base64.b64encode(f.read()).decode()
     if c.get("tags") and "tag_ids" in channel_fields:
         tag_ids = []
         for t in c["tags"]:
