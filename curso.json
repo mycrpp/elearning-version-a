@@ -1,13 +1,13 @@
 {
   "course": {
-    "name": "¿Quieres terminar tu contrato? Devolución de tu auto Wift",
-    "description": "<p>Todo lo que necesitas saber para terminar tu contrato y devolver tu auto sin sorpresas: requisitos para terminar antes, el paso a paso de la devolución, cómo preparar el auto, qué pasa si algo no está bien y cómo quedan tus cuentas.</p>",
+    "name": "Capacitación: término de contrato y devolución del auto",
+    "description": "<p>Capacitación para el equipo que atiende a clientes: requisitos para terminar antes, paso a paso de la devolución, preparación y revisión del auto, cobros por daños y km extra, y cómo quedan las cuentas. Es lo mismo que le explicamos al cliente, para que todos lo expliquemos igual.</p>",
     "tags": [
-      "Clientes",
+      "Capacitación interna",
       "Término de contrato"
     ],
-    "enroll": "public",
-    "visibility": "public",
+    "enroll": "invite",
+    "visibility": "members",
     "attach_pdf": "guia_termino_contrato_wift.pdf",
     "pdf_lesson_name": "Guía completa en PDF (descargable)",
     "cover_image": "assets/portada-curso.png"

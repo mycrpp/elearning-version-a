@@ -1,8 +1,17 @@
-# Curso eLearning: ¿Quieres terminar tu contrato? (Wift)
+# Término de contrato Wift: clientes en el momento justo + capacitación interna
 
-Curso para Odoo eLearning (`website_slides`) generado a partir de la "Guía término de contrato Wift", con la estética de wift.cl.
+Dos formatos a partir de la "Guía término de contrato Wift", con la estética de wift.cl:
 
-**Demo en línea:** https://mycrpp.github.io/elearning-version-a/
+- **Clientes:** información en el momento justo. 9 mensajes cortos (WhatsApp o correo) en los momentos clave del contrato, cada uno con una página de ayuda de 1 minuto, calculadoras y checklist. Demo: https://mycrpp.github.io/elearning-version-a/cliente/
+- **Equipo interno:** el curso eLearning completo en Odoo. Demo: https://mycrpp.github.io/elearning-version-a/
+
+Propuesta completa: https://claude.ai/artifact/LWbKuYeuTwyxgCBwbWP28Y
+
+`cliente/momentos.json` tiene el texto de los 9 mensajes y sus páginas de ayuda.
+
+---
+
+## Capacitación interna (curso eLearning)
 
 ## Estructura
 
@@ -37,7 +46,7 @@ Curso para Odoo eLearning (`website_slides`) generado a partir de la "Guía tér
 python3 cargar_curso_odoo.py --url https://TU-EMPRESA.odoo.com --db TU-BASE --user TU-USUARIO --key TU-API-KEY
 ```
 
-El curso queda sin publicar para que lo revises en eLearning > Cursos. Agrega `--publish` para publicarlo directo.
+El curso queda sin publicar y solo para miembros invitados, para que lo revises en eLearning > Cursos. Agrega `--publish` para publicarlo directo.
 
 Diferencias con la demo: en Odoo, los cuestionarios muestran todas las preguntas juntas (así funciona el módulo) y el botón del asistente se agrega aparte, como fragmento de código en el sitio.
 
